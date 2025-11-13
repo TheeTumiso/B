@@ -1,0 +1,28 @@
+[
+  {
+    "data" :{
+      "id": "7201170568080",
+      "cellphone": "0712994770",
+      "email": "Tumiso.Mvvana@iooredpandasioftware.co.za",
+      "password": "dCrd3VMRTteh4bis0@.94",
+       "confirmPassword": "dCrd3VMRTteh4bis0@.94",
+      "street": "Anth Park Avenue Street",
+      "city": "Pietermaritzburg Place",
+      "suburb": "Rosebank",
+      "postalCode": "2300",
+      "employerName": "TICKS Company",
+      "jobTittle": "QA",
+      "departmentInput": "IT",
+      "workPhoneInput": "0238474849",
+      "workStartDate": "2010-02-02",
+      "netIncomeInput": "4000",
+      "necessaryExpensesInput": "2300",
+      "repaymentsInput": "800",
+      "otherIncomeInput": "100"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

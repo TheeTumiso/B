@@ -1,0 +1,20 @@
+[
+  {
+    "data" :{
+      "id": "8110255490087",
+      "cellphone": "0712994770",
+      "email": "C4ttyg57@gmail.com",
+      "password": "dCrd3VMRTteh4bis0@.94",
+       "confirmPassword": "dCrd3VMRTteh4bis0@.94",
+      "street": "Another Stret",
+      "city": "Real Place",
+      "suburb": "Downs",
+      "postalCode": "2300"
+      
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

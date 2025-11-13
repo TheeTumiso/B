@@ -1,0 +1,34 @@
+[
+    {
+      "data" :{
+        "firstname": "Macaroney",
+        "mobile": "0712994770",
+        "workNumber": "0212994770",
+        "email": "Macaroney.Greenwood@gmail.com",
+        "surname": "Greenwood",
+        "searchQuestion": "How fast can I get this money.?",
+        "id": "8604125538085",
+        "password": "Zebra@11.",
+        "initials": "TN",
+        "city": "Tzaneen",
+        "suburb": "Modjadjiskloof",
+        "street": "Main Street",
+        "postalCode": "0815",
+        "grossIncomeInput": "23000",
+        "netIncomeInput": "21000",
+        "otherIncomeInput": "4000",
+        "necessaryExpensesInput": "1000",
+        "repaymentsInput": "7000",
+        "companyName": "Blues",
+        "position": "QE",
+        "department": "IT",
+        "accountNumberInput": "333445444",
+        "accountHolderInput": "ThatGuy"
+      },
+  
+      "results": {
+        "mustExist": "submit"
+      }
+    }
+  ]
+  

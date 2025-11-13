@@ -1,0 +1,28 @@
+[
+  {
+    "data" :{
+      "id": "8801245422087",
+      "cellphone": "0712994770",
+      "email": "6ttnhghgtggyyf57@gmail.com",
+      "password": "dCrd3VMRTteh4bis0@.94",
+       "confirmPassword": "dCrd3VMRTteh4bis0@.94",
+      "street": "Oak Lane Another Stret",
+      "city": "Real Place",
+      "suburb": "Downs",
+      "postalCode": "2300",
+      "employerName": "Company ARA",
+      "jobTittle": "QA",
+      "departmentInput": "IT",
+      "workPhoneInput": "0238474849",
+      "workStartDate": "2000-02-02",
+      "netIncomeInput": "26000",
+      "necessaryExpensesInput": "2300",
+      "repaymentsInput": "500",
+      "otherIncomeInput": "1000"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

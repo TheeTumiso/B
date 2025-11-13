@@ -1,0 +1,30 @@
+[
+  {
+    "data" :{
+      "id": "9212155232087",
+      "cellphone": "0712994770",
+      "email": "6itv4gftrffd57@gmail.com",
+      "password": "dCrd3VMRTteh4bis0@.94",
+       "confirmPassword": "dCrd3VMRTteh4bis0@.94",
+      "street": "Victoria Road Stret",
+      "city": "Real Place",
+      "suburb": "Downs",
+      "postalCode": "2300",
+      "employerName": "Company ARA",
+      "jobTittle": "QA",
+      "departmentInput": "IT",
+      "workPhoneInput": "0238474849",
+      "workStartDate": "2000-02-02",
+      "netIncomeInput": "3000",
+      "necessaryExpensesInput": "300",
+      "repaymentsInput": "500",
+      "otherIncomeInput": "100",
+      "accountNumberInput": "4047530911",
+      "accountHolderInput": "NCUBE"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

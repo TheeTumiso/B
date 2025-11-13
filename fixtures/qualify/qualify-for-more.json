@@ -1,0 +1,30 @@
+[
+  {
+    "data" :{
+      "id": "7403105949084",
+      "cellphone": "0712994770",
+      "email": "n55ffbbbxyh6g7vtyue7@gmail.com",
+      "password": "dCrdtt3VMRTteh4bis0@.94",
+      "confirmPassword": "dCrdtt3VMRTteh4bis0@.94",
+      "street": "Another Hillcrest Avenue Stret",
+      "city": "Real Place",
+      "suburb": "Durbanville",
+      "postalCode": "2300",
+      "employerName": "Company ARA",
+      "jobTittle": "QA",
+      "departmentInput": "IT",
+      "workPhoneInput": "0238474849",
+      "workStartDate": "2000-02-02",
+      "netIncomeInput": "26000",
+      "necessaryExpensesInput": "2300",
+      "repaymentsInput": "500",
+      "otherIncomeInput": "1000",
+      "accountNumberInput": "4047530660",
+      "accountHolderInput": "ABSA TEST"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

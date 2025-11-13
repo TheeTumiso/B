@@ -1,0 +1,20 @@
+[
+  {
+    "data" :{
+      "messageText": "Hi there. testing, testing, 1 2 3, testing"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  },
+    {
+    "data" :{
+      "messageText": "Hi there. testing, testing, 1 2 3, testing"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

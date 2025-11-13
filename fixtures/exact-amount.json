@@ -1,0 +1,58 @@
+[
+  {
+    "data" :{
+      "id": "8507125636080",
+      "cellphone": "0712994770",
+      "email": "Tumiyntm5vt5sea77nb@redpandasoftware.co.za",
+      "password": "dCrd3VMRTteh4bis0@.94",
+       "confirmPassword": "dCrd3VMRTteh4bis0@.94",
+      "street": "Maple Drive Stret",
+      "city": "Kimberley Place",
+      "suburb": "Downs Kensington",
+      "postalCode": "2300",
+      "employerName": "ComPS AD",
+      "jobTittle": "BA",
+      "departmentInput": "IT",
+      "workPhoneInput": "0238474849",
+      "workStartDate": "2000-02-02",
+      "netIncomeInput": "20440",
+      "necessaryExpensesInput": "2725",
+      "repaymentsInput": "500",
+      "otherIncomeInput": "10",
+      "accountNumberInput": "4047530911",
+      "accountHolderInput": "NCUBE"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  },
+  {
+    "data" :{
+      "id": "8509115727085",
+      "cellphone": "0712994770",
+      "email": "Tumins43lponb@redpandasoftware.co.za",
+      "password": "dCrd3VMRTteh4bis0@.94",
+       "confirmPassword": "dCrd3VMRTteh4bis0@.94",
+      "street": "Maple Drive Stret",
+      "city": "Kimberley Place",
+      "suburb": "Downs Kensington",
+      "postalCode": "2300",
+      "employerName": "ComPS AD",
+      "jobTittle": "BA",
+      "departmentInput": "IT",
+      "workPhoneInput": "0238474849",
+      "workStartDate": "2000-02-02",
+      "netIncomeInput": "20440",
+      "necessaryExpensesInput": "2725",
+      "repaymentsInput": "500",
+      "otherIncomeInput": "10",
+      "accountNumberInput": "4047530911",
+      "accountHolderInput": "NCUBE"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

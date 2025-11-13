@@ -1,0 +1,30 @@
+[
+  {
+    "data" :{
+      "id": "8505051325082",
+      "cellphone": "0712994770",
+      "email": "tutfbbbkrfj4mivc64riu8gi7@gmail.com",
+      "password": "dCrd3VMRTteh4bis0@.94",
+       "confirmPassword": "dCrd3VMRTteh4bis0@.94",
+      "street": "Lakeview Drive Stret",
+      "city": "Real Place",
+      "suburb": "Rondebosch",
+      "postalCode": "2300",
+      "employerName": "Company ARA",
+      "jobTittle": "QA",
+      "departmentInput": "IT",
+      "workPhoneInput": "0238474849",
+      "workStartDate": "2000-02-02",
+      "netIncomeInput": "56000",
+      "necessaryExpensesInput": "1300",
+      "repaymentsInput": "500",
+      "otherIncomeInput": "1000",
+      "accountNumberInput": "4047530911",
+      "accountHolderInput": "NCUBE"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

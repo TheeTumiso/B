@@ -1,0 +1,37 @@
+[
+  {
+    "data" :{
+      "firstname": "Macaroney",
+      "mobile": "0712994770",
+      "workNumber": "0212994770",
+      "email": "Macaroney.Greenwood@gmail.com",
+      "surname": "Greenwood",
+      "searchQuestion": "How fast can I get my loan.?",
+      "id": "8608140478084",
+      "password": "Thabiso@443.  ",
+      "initials": "TN",
+      "city": "Polokwane",
+      "suburb": "Berndor",
+      "street": "Main Street",
+      "postalCode": "0815",
+      "grossIncomeInput": "1500",
+      "netIncomeInput": "120",
+      "otherIncomeInput": "20",
+      "necessaryExpensesInput": "1500",
+      "repaymentsInput": "1000",
+      "companyName": "Blues",
+      "position": "QE",
+      "department": "IT",
+      "accountNumberInput": "475859928",
+      "accountHolderInput": "ThatGuy",
+      "employerInput": "Reds",
+      "jobTitleInput": "QA",
+      "departmentInput": "IT",
+      "workStartDateInput": "2010-03-03"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

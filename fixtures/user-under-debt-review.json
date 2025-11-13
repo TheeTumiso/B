@@ -1,0 +1,15 @@
+[
+  {
+    "data" :{
+      "id": "8104165938087",
+      "cellphone": "0712994770",
+      "email": "6ibyt5rfgb7@gmail.com",
+      "password": "dCrd3VMRTteh4bis0@.94",
+       "confirmPassword": "dCrd3VMRTteh4bis0@.94"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]

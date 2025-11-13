@@ -1,0 +1,16 @@
+[
+  {
+    "data" :{
+
+      "id": "8103160162081",
+      "cellphone": "0712994770",
+      "email": "Tumiso.Mngna@redpandasoftware.co.za",
+      "password": "t8r10u15Thabis0@.1442",
+      "confirmPassword": "t8r10u15Thabis0@.1442"
+    },
+
+    "results": {
+      "mustExist": "submit"
+    }
+  }
+]
